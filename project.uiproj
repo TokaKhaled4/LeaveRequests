@@ -1,0 +1,6 @@
+{
+  "Name": "LeaveRequests",
+  "ProjectType": "Process",
+  "Description": "Decides Delta Trading leave requests on REFramework and emails HR a summary.",
+  "MainFile": "Main.xaml"
+}
